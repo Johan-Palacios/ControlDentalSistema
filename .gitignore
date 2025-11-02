@@ -199,3 +199,9 @@ README.html
 *.iml
 .idea
 .exercism
+*/mysql_data/*
+mysql_data/*
+
+#ENV
+*.env
+
